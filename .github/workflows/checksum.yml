@@ -61,7 +61,7 @@ jobs:
         if: steps.targets.outputs.files != ''
         env:
           # renovate: datasource=docker depName=alpine
-          DOCKER_ALPINE_VERSION: "3.24"
+          DOCKER_ALPINE_VERSION: "3.25"
         run: |
           for f in ${{ steps.targets.outputs.files }}; do
             # cloudflared uses a `case "$CARCH"` per-arch pattern which
