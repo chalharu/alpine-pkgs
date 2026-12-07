@@ -2,7 +2,7 @@
 # Maintainer: Mitsuharu Seki <mitsu1986@gmail.com>
 pkgname=cloudflared
 # renovate: datasource=github-releases depName=cloudflare/cloudflared
-pkgver=2026.11.2
+pkgver=2026.12.0
 pkgrel=0
 pkgdesc="Cloudflare Tunnel client (formerly Argo Tunnel) "
 url="https://github.com/cloudflare/cloudflared"
@@ -21,11 +21,11 @@ pkggroups="$pkgname"
 install="$pkgname.pre-install"
 
 case "$CARCH" in
-    x86)     _binarch=386; sha512sums="89eddfb543b7170976579b4ce271d207ae2d6e598bdb41502b8a9f5db0c328f0d0acda42150a6819dd081aa91dafb45c2f06ae5fede8683117b6ea621dd32ec8  cloudflared-linux-$_binarch-$pkgver" ;;
-    x86_64)  _binarch=amd64; sha512sums="e8447830d00deac9ff57ab93098f012e968892edba4e98273f2bc9ac4cf4d2ed490d871da8c6cddabb2cf1248a933a7156d3614f866a205320134ce6791b1b4e  cloudflared-linux-$_binarch-$pkgver";;
-    armv7)   _binarch=arm; sha512sums="5d9e4a8ae4d4c094cedaaf0c77918a107444357bd2b633d70083bc9622813d360f10ab4335ab50af12a710f6781edd1bc11a707a555edb6a4cee6e4f28d50f90  cloudflared-linux-$_binarch-$pkgver";;
-    armhf)   _binarch=armhf; sha512sums="8a430c970830b520e2fe98f9b4cc28094aa9591cd46160f07d7868370280c9ad5d9a680b488e0536ba4433bbf73741d1137a6546294ebfb2d59c631db51c09b3  cloudflared-linux-$_binarch-$pkgver";;
-    aarch64) _binarch=arm64; sha512sums="729457b0df04a362f2429a7d865f8744dff3ae7c0b1618762b361bbf90619cbb44fde45af1814ef30b5461f8d7457e0a63156d76985a43574a065084d0291be3  cloudflared-linux-$_binarch-$pkgver";;
+    x86)     _binarch=386; sha512sums="ec2be0ee60f67a9e7382c73f4ce3fa27915818c83933da83c36b82949d2e414f1cd0bbad09c900b156c7c56088acbb4ddbf7023777b3c4feb2d456af37139f4a  cloudflared-linux-$_binarch-$pkgver" ;;
+    x86_64)  _binarch=amd64; sha512sums="1faa23736c45b1768cf67d88f14aaa1dbf7141dea59ad01d604e426d5d2eaf7dc9d0677032252a68f22d37676bdcaad056a580d1ccad4306c6649372a05bd09b  cloudflared-linux-$_binarch-$pkgver";;
+    armv7)   _binarch=arm; sha512sums="d5510708461247af298ede9fa2f8d77f3825ca8061feeae4d35d1cc5b187d95e246724580a3baaa8291ea3e5f54e1e06bb322cfbd1ffe72d04a11ea9f43de360  cloudflared-linux-$_binarch-$pkgver";;
+    armhf)   _binarch=armhf; sha512sums="732de3a0b3455ea6753717b210f8790e33d64c52274879d6aed827a18c26e102b6eade4afe6cf5d1fcaf738aa3e13bf753bd7269d806efe3012ac56b97b0bcb9  cloudflared-linux-$_binarch-$pkgver";;
+    aarch64) _binarch=arm64; sha512sums="ce6626b2dee31ad832c74c37cf2fc7e784548d5561e9179c5954e008f6af072c2390aeb1d7406c23c6ac83ce35628673a19b035a0604e11e9da19fc5686699e2  cloudflared-linux-$_binarch-$pkgver";;
     *)       msg "Unable to determine architecture from (CARCH=$CARCH)" ; return 1 ;;
 esac
 
