@@ -46,7 +46,7 @@ jobs:
           PACKAGER_PRIVKEY: ${{ secrets.PACKAGER_PRIVKEY }}
           PACKAGER_PUBKEY: ${{ vars.PACKAGER_PUBKEY }}
           # renovate: datasource=docker depName=alpine
-          DOCKER_ALPINE_VERSION: "3.24"
+          DOCKER_ALPINE_VERSION: "3.25"
         run: |
           docker run --platform linux/${{ inputs.arch }} --rm -i \
             -v $PWD/src:/${{ inputs.repository-name }}/${{ inputs.repository-name }} \
