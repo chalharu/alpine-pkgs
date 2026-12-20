@@ -21,11 +21,11 @@ pkggroups="$pkgname"
 install="$pkgname.pre-install"
 
 case "$CARCH" in
-    x86)     _binarch=386; sha512sums="ec2be0ee60f67a9e7382c73f4ce3fa27915818c83933da83c36b82949d2e414f1cd0bbad09c900b156c7c56088acbb4ddbf7023777b3c4feb2d456af37139f4a  cloudflared-linux-$_binarch-$pkgver" ;;
-    x86_64)  _binarch=amd64; sha512sums="1faa23736c45b1768cf67d88f14aaa1dbf7141dea59ad01d604e426d5d2eaf7dc9d0677032252a68f22d37676bdcaad056a580d1ccad4306c6649372a05bd09b  cloudflared-linux-$_binarch-$pkgver";;
-    armv7)   _binarch=arm; sha512sums="d5510708461247af298ede9fa2f8d77f3825ca8061feeae4d35d1cc5b187d95e246724580a3baaa8291ea3e5f54e1e06bb322cfbd1ffe72d04a11ea9f43de360  cloudflared-linux-$_binarch-$pkgver";;
-    armhf)   _binarch=armhf; sha512sums="732de3a0b3455ea6753717b210f8790e33d64c52274879d6aed827a18c26e102b6eade4afe6cf5d1fcaf738aa3e13bf753bd7269d806efe3012ac56b97b0bcb9  cloudflared-linux-$_binarch-$pkgver";;
-    aarch64) _binarch=arm64; sha512sums="ce6626b2dee31ad832c74c37cf2fc7e784548d5561e9179c5954e008f6af072c2390aeb1d7406c23c6ac83ce35628673a19b035a0604e11e9da19fc5686699e2  cloudflared-linux-$_binarch-$pkgver";;
+    x86)     _binarch=386; sha512sums="3e6047accf8a35a1ee11b03beeb76c40ee1bee810b41a6feb944a5dea6a0f08087558f41603c2a53d7c49d50ad7730cf8f7be19315e9b8d6e8300958fc6c0be6  cloudflared-linux-$_binarch-$pkgver" ;;
+    x86_64)  _binarch=amd64; sha512sums="7f752e541b1e43cfa6608069158aa35a265a1ee721a1b4cc75cdfd8477fcb75e9d38c5baa9a079fc5738147cc36edc71007d59db64fc852451427fea520b1a30  cloudflared-linux-$_binarch-$pkgver";;
+    armv7)   _binarch=arm; sha512sums="8d2ed6cdfc29624956cb118fa96689ce5dbbb3866c099293a673a9df671eaa5d8c054fce5015164a51c47c27317871064010a15d516335c44bc0c873e59216b4  cloudflared-linux-$_binarch-$pkgver";;
+    armhf)   _binarch=armhf; sha512sums="2f907a84c2ea260732e848a82b9bfd686c348ea13fdaeca7d6993e18633325203ebcc7dc9f7481f17226c9f2df788cef4e9b9222b51caa35f3f2e826d96d34ed  cloudflared-linux-$_binarch-$pkgver";;
+    aarch64) _binarch=arm64; sha512sums="9100332baa6f982645ef67719f80283a63dfb013672a6dc7805f06e06f548e7e9d7cd148c9917fdaad416e513261f261a7e1cc33905ec588717a4144f8ede42f  cloudflared-linux-$_binarch-$pkgver";;
     *)       msg "Unable to determine architecture from (CARCH=$CARCH)" ; return 1 ;;
 esac
 
